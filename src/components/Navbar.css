@@ -1,0 +1,109 @@
+.logo {
+  margin: 0;
+  padding: 0;
+  display: block;
+  line-height: 0;
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  box-sizing: border-box;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 15px;
+  justify-content: center;
+}
+
+
+
+.logo img {
+  width: 200px;
+  display: block;
+}
+
+.slogan {
+  display: flex;
+  text-align: end;
+  padding-top: 4.5rem;
+  font-family: "Roboto Slab", serif;
+  font-size: 2rem;
+  color: black;
+  margin: 1;
+}
+
+.slogan2 {
+  display: flex;
+  text-align: end;
+  font-family: "Dancing Script", cursive;
+  color: #8b0000;
+  font-size: 2rem;
+  margin: 10;
+}
+
+.nav-bar {
+  display: flex;
+  background-color: #666363f6;
+  padding: 1rem 2.5rem 0.8rem 5rem;
+  width: 100%;
+  margin-top: 100px;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: "Roboto Slab", serif;
+
+}
+
+.nav-container {
+  display: flex;
+  gap: 18rem;
+  align-items: center;
+}
+
+* {
+  outline: 1px solid rgb(197, 177, 60);
+}
+
+.nav-link {
+  color: white;
+  font-size: 1.8rem;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: solid;
+  color: rgb(140, 161, 170);
+}
+
+.nav-social {
+  display: flex;
+  gap: 2rem;
+  margin-left: auto;
+  font-size: 2rem;
+  padding-right: 3rem;
+  align-items: center;
+  color: white;
+}
+
+.nav-social a {
+  color: white;
+  transition: transform 0.2s;
+}
+
+.nav-social a:hover {
+  transform: scale(1.2);
+  text-decoration: solid;
+  color: rgb(140, 161, 170);
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    gap: 5rem;
+  }
+}

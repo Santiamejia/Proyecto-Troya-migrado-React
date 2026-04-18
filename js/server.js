@@ -9,10 +9,10 @@ app.use(cors());
 
 // Conexión a la base de datos
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',         // tu usuario de MySQL
-    password: '1234',     // tu contraseña
-    database: 'mi_app'    // nombre de tu base de datos
+    host: '127.0.0.1',
+    user: 'root',         // Usuario de MySQL
+    password: 'Ana.2024',     // Contraseña
+    database: 'mi_app'    // Nombre de base de datos
 });
 
 db.connect((err) => {
@@ -44,3 +44,34 @@ app.post('/registro', async (req, res) => {
 });
 
 app.listen(3000, () => console.log('Servidor corriendo en puerto 3000'));
+
+// Ruta de login
+app.post('/login', async (req, res) => {
+    const { correo, contrasena } = req.body;
+
+    const query = 'SELECT * FROM usuarios WHERE correo = ?';
+
+    db.query(query, [correo], async (err, results) => {
+        if (err) return res.status(500).json({ mensaje: 'Error en el servidor' });
+
+        if (results.length === 0) {
+            return res.status(400).json({ mensaje: 'Correo no encontrado' });
+        }
+
+        const usuario = results[0];
+        const coincide = await bcrypt.compare(contrasena, usuario.contrasena);
+
+        if (!coincide) {
+            return res.status(400).json({ mensaje: 'Contraseña incorrecta' });
+        }
+
+        res.json({ 
+            mensaje: 'Login exitoso',
+            usuario: {
+                id: usuario.id,
+                nombres: usuario.nombres,
+                correo: usuario.correo
+            }
+        });
+    });
+});

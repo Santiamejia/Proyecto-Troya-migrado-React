@@ -1,0 +1,131 @@
+html {
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+.body-registro {
+  background-color: #fff;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #000;
+}
+
+.volver {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1.4rem;
+  position: fixed;
+  top: 2rem;
+  left: 2rem;
+  color: #000;
+  text-decoration: none;
+}
+
+.volver:hover {
+  text-decoration: none !important;
+  color: rgb(12, 87, 79);
+}
+
+.contenedor-registro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 380px;
+}
+
+.logo-registro {
+  width: 10rem;
+}
+
+.titulo-registro {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.719);
+  padding: 2rem;
+  margin: 0;
+}
+
+.cuadro-registro {
+  background-color: rgba(248, 243, 243, 0.863);
+  border-radius: 10px;
+  font-family: "Nunito Sans", sans-serif;
+  padding: 2.5rem;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgb(35, 16, 104);
+}
+
+.registro-formulario {
+  font-size: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.registro-formulario label {
+  font-weight: 300;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.registro-formulario input {
+  font-family: "Nunito Sans", sans-serif;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 10rem;
+  font-size: 1.5rem;
+  width: 100%;
+  max-width: 30rem;
+}
+
+.registro-formulario button {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1.5rem;
+  padding: 0.8rem;
+  border-radius: 10rem;
+  width: 100%;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.registro-formulario button:hover {
+  background: #f0f0f0;
+}
+
+.fila-doble {
+  display: flex;
+  gap: 2rem;
+  max-width: 30rem;
+}
+
+.fila-doble div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.inicio-sesion {
+  font-family: "Roboto Slab", serif;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: black;
+}
+
+.inicio-sesion:hover {
+  text-decoration:
+    underline;
+}
